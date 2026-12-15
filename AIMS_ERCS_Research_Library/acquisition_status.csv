@@ -1,0 +1,16 @@
+﻿url,status,sha256
+https://www.gao.gov/products/gao-25-107611,FAILED: 403 Client Error: Forbidden for url: https://www.gao.gov/products/gao-25-107611,
+https://www.gao.gov/products/gao-24-106566,FAILED: 403 Client Error: Forbidden for url: https://www.gao.gov/products/gao-24-106566,
+https://www.oversight.gov/sites/default/files/documents/reports/2025-09/2025208050fr.pdf,IMPORTED_V5,4b4b64bb54718586f09770ec8ede4b40bba01a832f3e656354edb407b85e1a3c
+https://www.oversight.gov/sites/default/files/documents/reports/2024-08/2024200038fr.pdf,IMPORTED_V5,17933d2281e5e2c7aa800d620cec888d5fcccae258a72e62c514f4c1a69d1e20
+https://www.tigta.gov/reports/audit,FAILED: 404 Client Error: Not Found for url: https://www.tigta.gov/reports/audit,
+https://www.oversight.gov/reports,FAILED: 406 Client Error: Not Acceptable for url: https://www.oversight.gov/robots.txt,
+https://www.taxpayeradvocate.irs.gov/reports/,OK,c04b64f95d2eae668959a4197b9cf708afff556afbf7091f7f9855eb21b561c7
+https://home.treasury.gov/about/budget-financial-reporting-planning-and-performance,OK,05a9ddcbf71389b1976b5cf496a35e372e8d5d46c8e22657e7d351456d836b98
+https://www.irs.gov/about-irs/irs-strategic-plan,OK,200c9a6d8bd5c32c2306c3543c05faa371385325b21a9ab698e63c1c8ea09cc5
+https://www.gao.gov/search,FAILED: robots.txt disallows URL,
+https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2020/09/Special-Report.pdf,OK,d9e6f4492285a50d580b9e5ef3a38f73a0c2db8c2594e003f610c99c85f7bcbc
+https://www.irs.gov/pub/irs-pdf/p3744.pdf,OK,3fecdb01c792fb0e077eedfb64790f6d07a9a9f17647176a1cdfc1363b0bc000
+https://www.irs.gov/pub/newsroom/letter-to-secretary-yellen-direct-file.pdf,OK,008c634c7fed1590f2c886714096f535e81474ac60b5703bd54b99fef95e1271
+https://www.irs.gov/pub/newsroom/letter-to-federation-of-tax-administrators.pdf,OK,1b93685eda83aaeaffba88b0163fd86953891c48fa90644eef1839864206f6d1
+https://www.irs.gov/pub/newsroom/11x17-ira-initiative-dependencies.pdf,OK,b2cf57f6cb59b162d9718c7e637e34839fd4f1c9004b02768f81ed40c1ff7aec
