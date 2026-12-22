@@ -1,0 +1,15 @@
+Test,Name,Priority,Weight,Score (0-3),Weighted score,Evidence,Notes
+T01,Batch posting and rejects,High,2,,,,
+T02,Data model and keys,High,2,,,,
+T03,Field edits in a large online program,High,2,,,,
+T04,Data conversion fidelity,High,2,,,,
+T05,Period-end calculation,Medium,1,,,,
+T06,Date logic and Assembler,Medium,1,,,,
+T07,Inquiry screens to read APIs,Medium,1,,,,
+T08,Reports,Medium,1,,,,
+T09,Reference data,Medium,1,,,,
+T10,Batch job flow,Medium,1,,,,
+T11,User access and roles,Medium,1,,,,
+T12,Messaging to APIs and events,Low,1,,,,
+T13,Mixed coding styles,Medium,1,,,,
+Total,,,,,"=SUM(F2:F14)",,Maximum 51 (17 weight x 3)
